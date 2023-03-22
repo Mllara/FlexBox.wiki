@@ -12,7 +12,7 @@ display: flex
 
 -flex-direction: column-reverse (muda o sentido da coluna)
 
-**2 propriedade **- após decidir a primeira, esta 2 propriedade vai servir para alinhar os elementos ao longo do eixo principal.
+**2 propriedade ** - após decidir a primeira, esta 2 propriedade vai servir para alinhar os elementos ao longo do eixo principal.
 
 justify-content
 
